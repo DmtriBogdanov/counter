@@ -1,0 +1,29 @@
+.app {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 200px;
+  flex-wrap: wrap;
+
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 20px;
+  width: 100%;
+  border: 2px solid #33bdc2;
+  border-radius: 10px;
+  padding: 20px;
+  min-height: 180px;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  border: 2px solid #33bdc2;
+  padding: 20px;
+  border-radius: 10px;
+}

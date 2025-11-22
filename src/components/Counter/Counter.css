@@ -1,0 +1,11 @@
+.counter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 700px;
+  border: 2px solid #33bdc2;
+  border-radius: 10px;
+  padding: 20px;
+}

@@ -1,0 +1,15 @@
+button {
+  border: none;
+  background-color: #33bdc2;
+  padding: 10px 50px;
+  border-radius: 10px;
+  color: #000000;
+  font-size: 50px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
